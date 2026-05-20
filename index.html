@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather & News Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>Weather & News Hub</h1>
+                <p class="subtitle">Stay updated with weather and trending news</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Weather Section -->
+            <section class="weather-section">
+                <div class="section-header">
+                    <h2>Current Weather</h2>
+                    <div class="location-input">
+                        <input 
+                            type="text" 
+                            id="locationInput" 
+                            placeholder="Enter city name..." 
+                            autocomplete="off"
+                        >
+                        <button id="searchBtn" class="btn-primary">Search</button>
+                    </div>
+                </div>
+
+                <div id="weatherContainer" class="weather-container">
+                    <div class="loading">
+                        <p>Loading weather data...</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- News Section -->
+            <section class="news-section">
+                <div class="section-header">
+                    <h2>Trending News</h2>
+                    <div class="news-filters">
+                        <select id="categoryFilter" class="filter-select">
+                            <option value="general">General</option>
+                            <option value="business">Business</option>
+                            <option value="entertainment">Entertainment</option>
+                            <option value="health">Health</option>
+                            <option value="science">Science</option>
+                            <option value="sports">Sports</option>
+                            <option value="technology">Technology</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="newsContainer" class="news-container">
+                    <div class="loading">
+                        <p>Loading trending news...</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 Weather & News Hub. All rights reserved.</p>
+            <p class="data-credit">Weather data from OpenWeatherMap | News data from NewsAPI</p>
+        </footer>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
